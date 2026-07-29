@@ -5,10 +5,10 @@
 #     "table" : ["a piece of furniture", "list of facts & figures"]
 # }
 
-allSubject = {
-    "python","java","c++",
-    "python","javascript",
-    "java","python","java","c++","c"
+# allSubject = {
+#     "python","java","c++",
+#     "python","javascript",
+#     "java","python","java","c++","c"
     
-}
-print(len(allSubject))
+# }
+# print(len(allSubject))
